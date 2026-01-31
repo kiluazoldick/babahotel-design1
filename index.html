@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baba Hôtel - Confort et élégance à Logpom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "baba-blue": "#7EC8E3",
+              "baba-red": "#FF5A5F",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: "Poppins", sans-serif;
+        scroll-behavior: smooth;
+      }
+      .hero-image {
+        background-image:
+          linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+          url("images/hero.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+      .room-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+      .service-icon {
+        transition: all 0.3s ease;
+      }
+      .service-card:hover .service-icon {
+        transform: scale(1.1);
+        color: #ff5a5f;
+      }
+      .map-placeholder {
+        background-image: url("https://maps.app.goo.gl/aEGAU7SyQbATkgnm6");
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center">
+          <span class="text-2xl font-bold text-baba-blue">BABA HÔTEL</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a href="#" class="text-gray-700 hover:text-baba-blue font-medium"
+            >Accueil</a
+          >
+          <a href="#" class="text-gray-700 hover:text-baba-blue font-medium"
+            >Chambres</a
+          >
+          <a href="#" class="text-gray-700 hover:text-baba-blue font-medium"
+            >Services</a
+          >
+          <a href="#" class="text-gray-700 hover:text-baba-blue font-medium"
+            >Contact</a
+          >
+        </div>
+        <div class="md:hidden">
+          <i data-feather="menu" class="text-gray-700"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="hero-image h-screen flex items-center justify-center text-white"
+    >
+      <div class="text-center px-4">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">Baba Hôtel</h1>
+        <h2 class="text-xl md:text-2xl mb-8">Confort et élégance à Logpom</h2>
+        <p class="text-lg mb-8 max-w-2xl mx-auto">
+          Chambres et studios meublés à prix accessibles
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a
+            href="#"
+            class="bg-baba-red hover:bg-red-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition duration-300"
+            >Réserver maintenant</a
+          >
+          <a
+            href="#"
+            class="bg-white hover:bg-gray-100 text-baba-red font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 flex items-center justify-center gap-2"
+          >
+            <i data-feather="phone"></i> Appeler
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-baba-blue">
+          Nos Services
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Service 1 -->
+          <div
+            class="service-card bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition duration-300"
+          >
+            <div class="service-icon text-baba-blue mb-4">
+              <i data-feather="home" class="w-12 h-12 mx-auto"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Chambres Confortables</h3>
+            <p class="text-gray-600">
+              Des chambres spacieuses et bien équipées pour votre confort.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div
+            class="service-card bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition duration-300"
+          >
+            <div class="service-icon text-baba-blue mb-4">
+              <i data-feather="box" class="w-12 h-12 mx-auto"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Studios Meublés</h3>
+            <p class="text-gray-600">
+              Studios entièrement équipés pour des séjours prolongés.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div
+            class="service-card bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition duration-300"
+          >
+            <div class="service-icon text-baba-blue mb-4">
+              <i data-feather="tag" class="w-12 h-12 mx-auto"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Tarifs Accessibles</h3>
+            <p class="text-gray-600">
+              Des prix compétitifs pour un excellent rapport qualité-prix.
+            </p>
+          </div>
+
+          <!-- Service 4 -->
+          <div
+            class="service-card bg-white p-6 rounded-xl shadow-md text-center hover:shadow-lg transition duration-300"
+          >
+            <div class="service-icon text-baba-blue mb-4">
+              <i data-feather="shield" class="w-12 h-12 mx-auto"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Sécurité & Tranquillité</h3>
+            <p class="text-gray-600">
+              Un environnement sécurisé pour votre tranquillité d'esprit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-baba-blue">
+          Pourquoi choisir Baba Hôtel ?
+        </h2>
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+          <div class="lg:w-1/2">
+            <img
+              src="images/choseus.jpg"
+              alt="Baba Hôtel"
+              class="rounded-xl shadow-lg w-full"
+            />
+          </div>
+          <div class="lg:w-1/2">
+            <div class="mb-6">
+              <h3 class="text-xl font-semibold mb-2 flex items-center gap-2">
+                <i data-feather="map-pin" class="text-baba-blue"></i> Proximité
+                & Accessibilité
+              </h3>
+              <p class="text-gray-600">
+                Situé à Logpom, Douala, notre hôtel est facilement accessible
+                depuis les principaux axes routiers.
+              </p>
+            </div>
+            <div class="mb-6">
+              <h3 class="text-xl font-semibold mb-2 flex items-center gap-2">
+                <i data-feather="star" class="text-baba-blue"></i> Propreté et
+                Confort
+              </h3>
+              <p class="text-gray-600">
+                Nous mettons un point d'honneur à maintenir nos chambres et
+                espaces communs impeccables.
+              </p>
+            </div>
+            <div class="mb-6">
+              <h3 class="text-xl font-semibold mb-2 flex items-center gap-2">
+                <i data-feather="dollar-sign" class="text-baba-blue"></i>
+                Rapport Qualité/Prix
+              </h3>
+              <p class="text-gray-600">
+                Offrez-vous un hébergement de qualité à des prix très
+                compétitifs.
+              </p>
+            </div>
+            <div class="mb-6">
+              <h3 class="text-xl font-semibold mb-2 flex items-center gap-2">
+                <i data-feather="headphones" class="text-baba-blue"></i> Service
+                Client
+              </h3>
+              <p class="text-gray-600">
+                Notre équipe est disponible 24/7 pour répondre à vos besoins.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms Preview Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-baba-blue">
+          Nos Chambres & Studios
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Room 1 -->
+          <div
+            class="room-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300"
+          >
+            <img
+              src="images/chambre1.jpg"
+              alt="Chambre Standard"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Chambre Standard</h3>
+              <p class="text-gray-600 mb-4">
+                Chambre confortable avec lit double, salle de bain privée et
+                climatisation.
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-baba-blue"
+                  >À partir de 25,000 FCFA/nuit</span
+                >
+                <a
+                  href="#"
+                  class="text-baba-red hover:text-red-600 font-medium flex items-center gap-1"
+                >
+                  Voir plus <i data-feather="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room 2 -->
+          <div
+            class="room-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300"
+          >
+            <img
+              src="images/chambre2.jpg"
+              alt="Chambre Deluxe"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Chambre Deluxe</h3>
+              <p class="text-gray-600 mb-4">
+                Espace plus grand avec coin salon, parfait pour les longs
+                séjours.
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-baba-blue"
+                  >À partir de 35,000 FCFA/nuit</span
+                >
+                <a
+                  href="#"
+                  class="text-baba-red hover:text-red-600 font-medium flex items-center gap-1"
+                >
+                  Voir plus <i data-feather="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room 3 -->
+          <div
+            class="room-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300"
+          >
+            <img
+              src="images/studio.jpg"
+              alt="Studio Familial"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2">Studio Familial</h3>
+              <p class="text-gray-600 mb-4">
+                Espace spacieux avec cuisine équipée, idéal pour les familles.
+              </p>
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-baba-blue"
+                  >À partir de 45,000 FCFA/nuit</span
+                >
+                <a
+                  href="#"
+                  class="text-baba-red hover:text-red-600 font-medium flex items-center gap-1"
+                >
+                  Voir plus <i data-feather="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-12">
+          <a
+            href="#"
+            class="bg-baba-blue hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 inline-flex items-center gap-2"
+          >
+            Voir toutes nos chambres
+            <i data-feather="arrow-right" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-baba-blue">
+          Localisation & Contact
+        </h2>
+        <div class="flex flex-col lg:flex-row gap-12">
+          <div class="lg:w-1/2">
+            <div
+              class="map-placeholder h-96 rounded-xl shadow-lg overflow-hidden"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.830704553405!2d9.748524875705424!3d4.054923095918854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610da6b4e8a5b7%3A0xc9ce6d800ac8f0ef!2sBaba%20h%C3%B4tel!5e0!3m2!1sfr!2scm!4v1769801469576!5m2!1sfr!2scm"
+                width="100%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Google Maps location of Baba Hôtel"
+              ></iframe>
+            </div>
+          </div>
+          <div class="lg:w-1/2">
+            <h3 class="text-2xl font-semibold mb-4">Nous trouver</h3>
+            <p class="text-gray-600 mb-6">
+              Baba Hôtel est situé au cœur de Logpom, Douala, facilement
+              accessible depuis les principales artères de la ville.
+            </p>
+
+            <div class="mb-6">
+              <h4 class="text-lg font-medium mb-2 flex items-center gap-2">
+                <i data-feather="map-pin" class="text-baba-blue"></i> Adresse
+              </h4>
+              <p class="text-gray-600">
+                Rue Principale, Ndongbong, Douala, Cameroun
+              </p>
+            </div>
+
+            <div class="mb-6">
+              <h4 class="text-lg font-medium mb-2 flex items-center gap-2">
+                <i data-feather="phone" class="text-baba-blue"></i> Téléphone
+              </h4>
+              <p class="text-gray-600">+237 6XX XXX XXX</p>
+            </div>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+              <a
+                href="#"
+                class="bg-baba-red hover:bg-red-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 flex items-center gap-2"
+              >
+                <i data-feather="message-square"></i> WhatsApp
+              </a>
+              <a
+                href="#"
+                class="bg-baba-blue hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 flex items-center gap-2"
+              >
+                <i data-feather="phone"></i> Appeler
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 hover:bg-black text-white font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 flex items-center gap-2"
+              >
+                <i data-feather="map"></i> Itinéraire
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between gap-8">
+          <div class="mb-8 md:mb-0">
+            <h3 class="text-2xl font-bold text-baba-blue mb-4">BABA HÔTEL</h3>
+            <p class="text-gray-400 mb-4">Confort et élégance à Ndongbong</p>
+            <p class="text-gray-400">
+              Rue Principale, Logpom<br />Douala, Cameroun
+            </p>
+          </div>
+
+          <div class="mb-8 md:mb-0">
+            <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white transition"
+                  >Accueil</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white transition"
+                  >Chambres</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white transition"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white transition"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-8 md:mb-0">
+            <h4 class="text-lg font-semibold mb-4">Contact</h4>
+            <ul class="space-y-2">
+              <li class="flex items-center gap-2 text-gray-400">
+                <i data-feather="phone" class="w-4 h-4"></i> +237 6XX XXX XXX
+              </li>
+              <li class="flex items-center gap-2 text-gray-400">
+                <i data-feather="mail" class="w-4 h-4"></i>
+                contact@babahotel.com
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Réseaux sociaux</h4>
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition"
+              >
+                <i data-feather="facebook" class="w-5 h-5"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition"
+              >
+                <i data-feather="instagram" class="w-5 h-5"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition"
+              >
+                <i data-feather="twitter" class="w-5 h-5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2026 Baba Hôtel. Tous droits réservés.</p>
+          <div class="mt-2">
+            <a href="#" class="text-gray-400 hover:text-white transition"
+              >Mentions légales</a
+            >
+            |
+            <a href="#" class="text-gray-400 hover:text-white transition"
+              >Politique de confidentialité</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="#"
+      class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-xl z-50 transition"
+    >
+      <i data-feather="message-square" class="w-6 h-6"></i>
+    </a>
+
+    <script>
+      feather.replace();
+
+      // Mobile menu toggle functionality would go here
+      document.addEventListener("DOMContentLoaded", function () {
+        // Simple fade-in animation for sections
+        const sections = document.querySelectorAll("section");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+                entry.target.style.transform = "translateY(0)";
+              }
+            });
+          },
+          { threshold: 0.1 },
+        );
+
+        sections.forEach((section) => {
+          section.style.opacity = 0;
+          section.style.transform = "translateY(20px)";
+          section.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+          observer.observe(section);
+        });
+      });
+    </script>
+  </body>
+</html>
